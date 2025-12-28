@@ -1,0 +1,6 @@
+*.class
+*.jar
+*.log
+build/
+nbproject/
+Dockerfile.txt
